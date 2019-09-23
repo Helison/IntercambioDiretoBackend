@@ -35,4 +35,5 @@ Tecnologia:
 
 5. Utilizar _Swagger_ para visão dos __endpoints__
 <br>
+
 ![Swagger](https://github.com/Helison/IntercambioDiretoBackend/blob/master/Swagger.png)
