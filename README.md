@@ -1,8 +1,12 @@
 
 ## Intercambio Direto - Projeto backend
+
 <br>
+
 ### Especificação Backend
+
 <br>
+
 Metodologia:
 
 * Estruturação em camadas;
@@ -31,7 +35,7 @@ Tecnologia:
 
 3. Executar _Biuld Solution_
 
-4. Criar um banco SQL com o nome __IntercambioDireto__
+4. Criar o banco SQL com o nome __IntercambioDireto__
 
 5. Adicionar __StringConnection__ no appSettings
 
